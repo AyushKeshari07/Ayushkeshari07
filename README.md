@@ -99,13 +99,12 @@ An interactive memory game that challenges players to remember and repeat sequen
 
 ## 📈 Contribution Activity Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=ayushkeshari07&theme=tokyo-night&hide_border=true&area=true)
-
+[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=ayushkeshari07&theme=github-compact)](https://github.com/ayushkeshari07)
 ---
 
 ## 🏆 GitHub Trophies
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=ayushkeshari07&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1)
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=ayushkeshari07&theme=radical&no-frame=true&no-bg=true&margin-w=4)](https://github.com/ayushkeshari07)
 
 ---
 
