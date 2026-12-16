@@ -102,6 +102,9 @@ An interactive memory game that challenges players to remember and repeat sequen
 ## 🏆 GitHub Trophies
 
 ![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=ayushkeshari07&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+<p align="center">
+  <img src="YOUR_TROPHY_URL" />
+</p>
 
 ---
 
