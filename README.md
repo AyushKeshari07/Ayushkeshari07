@@ -95,14 +95,13 @@ An interactive memory game that challenges players to remember and repeat sequen
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=ayushkeshari07&theme=tokyonight&hide_border=true)
 
----
-## 📈 Contribution Activity Graph
+## 🐍 Contribution Snake
 
 ![GitHub Contribution Snake](https://raw.githubusercontent.com/ayushkeshari07/ayushkeshari07/output/github-contribution-grid-snake.svg)
 
 ## 🏆 GitHub Trophies
 
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=ayushkeshari07&theme=radical&no-frame=true&no-bg=true&margin-w=4)](https://github.com/ayushkeshari07)
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=ayushkeshari07&theme=radical&no-frame=true&no-bg=true&margin-w=4)
 
 ---
 
