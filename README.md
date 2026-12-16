@@ -26,7 +26,7 @@ I'm a passionate developer from India who enjoys learning new technologies, solv
 
 ## 🛠️ Languages and Tools
 
-[![Skills](https://skillicons.dev/icons?i=java,python,javascript,html,css,react,nodejs,express,mongodb,mysql,git,github,vscode&perline=7)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=java,python,javascript,html,css,react,nodejs,express,c++,mongodb,mysql,git,github,vscode&perline=7)](https://skillicons.dev)
 
 ---
 
