@@ -97,8 +97,8 @@ An interactive memory game that challenges players to remember and repeat sequen
 
 ---
 ## 📈 Contribution Activity Graph
----
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=ayushkeshari07&theme=github-compact)
+
+![GitHub Contribution Snake](https://raw.githubusercontent.com/ayushkeshari07/ayushkeshari07/output/github-contribution-grid-snake.svg)
 
 ## 🏆 GitHub Trophies
 
