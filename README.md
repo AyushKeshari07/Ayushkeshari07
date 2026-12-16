@@ -24,9 +24,44 @@ I'm a passionate developer from India who enjoys learning new technologies, solv
 
 ---
 
+
 ## 🛠️ Languages and Tools
 
-[![Skills](https://skillicons.dev/icons?i=java,python,javascript,html,css,react,nodejs,express,c++,mongodb,mysql,git,github,vscode&perline=7)](https://skillicons.dev)
+### 💻 Programming Languages
+
+![Java](https://skillicons.dev/icons?i=java)
+![Python](https://skillicons.dev/icons?i=python)
+![JavaScript](https://skillicons.dev/icons?i=javascript)
+![C](https://skillicons.dev/icons?i=c)
+![C++](https://skillicons.dev/icons?i=cpp)
+![PHP](https://skillicons.dev/icons?i=php)
+
+### 🎨 Frontend Development
+
+![HTML5](https://skillicons.dev/icons?i=html)
+![CSS3](https://skillicons.dev/icons?i=css)
+![Bootstrap](https://skillicons.dev/icons?i=bootstrap)
+![React](https://skillicons.dev/icons?i=react)
+![Redux](https://skillicons.dev/icons?i=redux)
+
+### ⚙️ Backend Development
+
+![Node.js](https://skillicons.dev/icons?i=nodejs)
+![Express](https://skillicons.dev/icons?i=express)
+
+### 🗄️ Databases
+
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+
+### 🔧 Tools and Platforms
+
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![VS Code](https://skillicons.dev/icons?i=vscode)
+![Linux](https://skillicons.dev/icons?i=linux)
+![Docker](https://skillicons.dev/icons?i=docker)
 
 ---
 
